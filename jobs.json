@@ -1,7 +1,553 @@
 {
-  "updated": "2026-12-18",
-  "from": "2026-11-19",
+  "updated": "2026-12-19",
+  "from": "2026-11-20",
   "jobs": [
+    {
+      "id": 1216178,
+      "title": "媒介转正实习生",
+      "company": "知乎",
+      "brand": "知乎",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PtGle26mNt033TCIV1XWREO.ico",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/zhihu/68321#/job/d957803a-8ccd-44ed-a3f2-9c719ba98452",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "推广/投放",
+      "category_l3": "媒介专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "27届，本科及以上学历",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "有媒体或广告公司媒介相关经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "互联网媒体特性"
+      ],
+      "posted_at": "2026-12-18T09:02:24",
+      "first_seen_at": "2026-12-18T20:48:23.353269",
+      "last_seen_at": "2026-12-18T20:49:24.796962"
+    },
+    {
+      "id": 1215271,
+      "title": "市场部-媒介实习生",
+      "company": "达势股份",
+      "brand": "达势股份",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4A2DjK21nlx15gN0M4g7eiQ.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/dominos/7133#/job/eee85b6a-b45d-4dea-8512-1a87ee393629",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "推广/投放",
+      "category_l3": "媒介专员",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "消费/零售"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "网感"
+      ],
+      "posted_at": "2026-12-18T08:59:42",
+      "first_seen_at": "2026-12-18T19:15:51.708466",
+      "last_seen_at": "2026-12-18T19:17:34.112846"
+    },
+    {
+      "id": 1216111,
+      "title": "日常实习-市场营销实习生-网约车平台公司-【MJ021067】",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/c948f3e8c878fb3505d4327b1b32342641a20015e96ff70437b3921930031ad1.ico",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/e10ce7c0-3096-4dd9-a012-ec3b81b76a9c",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "市场营销",
+      "category_l3": "活动策划执行",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "新闻传播学类",
+        "数学类",
+        "统计学",
+        "计算机类",
+        "市场营销"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "市场营销/新闻传播/统计学/数学/计算机等专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "用户思维",
+        "数据分析能力",
+        "Office软件"
+      ],
+      "posted_at": "2026-12-18T08:10:42",
+      "first_seen_at": "2026-12-18T20:42:23.450034",
+      "last_seen_at": "2026-12-18T20:43:25.220513"
+    },
+    {
+      "id": 1216309,
+      "title": "市场营销实习生（北京）",
+      "company": "在线途游（北京）科技有限公司",
+      "brand": "途游游戏",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1mvOwlwflmg89bFT42JVbv.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://app.mokahr.com/campus-recruitment/tuyoogame/71965#/job/e39fc883-64b9-4864-b86b-c773098ade1a",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "推广/投放",
+      "category_l3": "媒介专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "本科及以上学历，28届在校生，热爱游戏，对游戏内容及玩家生态有持续关注和投入。",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "快手、B站、虎牙等平台",
+        "直播及内容生态",
+        "分析优质内容受欢迎的原因"
+      ],
+      "posted_at": "2026-12-18T07:36:57",
+      "first_seen_at": "2026-12-18T20:57:02.244715",
+      "last_seen_at": "2026-12-18T20:59:17.202715"
+    },
+    {
+      "id": 1215042,
+      "title": "市场推广实习生(J44474)",
+      "company": "海信集团",
+      "brand": "海信",
+      "company_logo_url": "https://apply-bucket-prod.jinliqiuzhi.com/company-logos/e61a44f064111566441b20cf8dedef9b097f5afcd98328d7fb9acc4553ee6e92.ico",
+      "company_tags": [],
+      "url": "https://jobs.hisense.com/intern/detail?jobAdId=c2be58ca-9b1c-4b18-9efc-428d70c1d99a",
+      "status": "open",
+      "cities": [
+        "青岛"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "青岛"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "市场营销",
+      "category_l3": "活动策划执行",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "工学"
+      ],
+      "graduation_requirement": "在读学生",
+      "major_requirement": "本科及以上学历，英语四级以上，暖通/能动/建环/制冷与低温等相关专业；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在读学生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语四级以上"
+      ],
+      "posted_at": "2026-12-18T05:46:21",
+      "first_seen_at": "2026-12-18T19:02:51.137700",
+      "last_seen_at": "2026-12-18T19:04:33.963106"
+    },
+    {
+      "id": 1216303,
+      "title": "数字营销实习生 （文娱方向）",
+      "company": "上海久事智慧体育有限公司",
+      "brand": "上海久事智慧体育",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=231982403017509004",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "市场营销",
+      "category_l3": "活动策划执行",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "广告学",
+        "市场营销",
+        "文化产业管理"
+      ],
+      "graduation_requirement": "本科及以上学历在读",
+      "major_requirement": "本科及以上学历在读，市场营销、广告、传媒、中文、文化产业等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "在校生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 100,
+      "salary_max": 150,
+      "skills": [
+        "网感和内容敏感度",
+        "主流社交平台（小红书、抖音、微博等）的内容玩法",
+        "多任务协调能力",
+        "PPT等基础办公软件"
+      ],
+      "posted_at": "2026-12-18T01:33:38",
+      "first_seen_at": "2026-12-18T20:56:22.557193",
+      "last_seen_at": "2026-12-18T20:59:13.437916"
+    },
+    {
+      "id": 1215914,
+      "title": "Working Student, Market Management",
+      "company": "Allianz Insurance",
+      "brand": "Allianz Insurance",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/JV7gZVIflVJLCdy3iJw2p.ico",
+      "company_tags": [],
+      "url": "https://careers.allianz.com/global/en/job/AISAIPGB112201EXTERNALENGLOBAL/Working-Student-Market-Management",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "市场营销",
+      "category_l3": "市场营销策划",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "金融"
+      ],
+      "majors": [
+        "管理学"
+      ],
+      "graduation_requirement": "Current undergraduate or graduate students; both local and international students are welcome (international students must obtain a work permit in advance)",
+      "major_requirement": "Majors in Business, Economics, Finance, Actuarial Science, Statistics, Law, Political Science or related fields are preferred",
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "unknown",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 33000,
+      "salary_max": 33000,
+      "skills": [
+        "generative AI tool (e.g., ChatGPT)"
+      ],
+      "posted_at": "2026-12-18T01:32:11",
+      "first_seen_at": "2026-12-18T20:08:23.866585",
+      "last_seen_at": "2026-12-18T20:10:28.397042"
+    },
+    {
+      "id": 1215633,
+      "title": "海外效果广告投放实习生",
+      "company": "美团",
+      "brand": "美团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1AB4jd21TZZA199bFrzRlf.ico",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5004709155",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "推广/投放",
+      "category_l3": "媒介投放",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "广告学",
+        "市场营销"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "市场营销、广告、传媒或相关专业优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "基础的数据分析能力",
+        "英语读写能力",
+        "办公软件及基础数据分析工具"
+      ],
+      "posted_at": "2026-12-18T00:38:27",
+      "first_seen_at": "2026-12-18T19:37:17.061136",
+      "last_seen_at": "2026-12-18T19:40:15.696681"
+    },
+    {
+      "id": 1216377,
+      "title": "达人营销实习生",
+      "company": "网易",
+      "brand": "网易",
+      "company_logo_url": null,
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://hr.163.com/job-detail.html?id=80585",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "推广/投放",
+      "category_l3": "媒介投放",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届及之后毕业的全日制在校生，可全勤优先，近期可入职，可实习3-6个月",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "不限",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "创意策划能力",
+        "网感",
+        "数据分析能力"
+      ],
+      "posted_at": "2026-12-17T21:45:34",
+      "first_seen_at": "2026-12-18T21:02:23.998008",
+      "last_seen_at": "2026-12-18T21:06:17.011415"
+    },
+    {
+      "id": 1216147,
+      "title": "【2026实习】项目助理",
+      "company": "长川科技",
+      "brand": "长川科技",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/22a5zpUnzYq2yh1IQ1JZFyE.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "http://hrm-out.hzcctech.com:8083/RedseaPlatform/zhaopin/zpChannelQrCode/officePage.mob?detailRequestId=98a79d65-1574-4acb-8851-4d3047f245ed&jumpPageId=detail&recruitWay=4&rootId=hzcctech",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "政府事务",
+      "category_l3": "项目申报专员",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "语言表达能力",
+        "文字撰写",
+        "协调与沟通能力",
+        "英语水平良好",
+        "检索、阅读、翻译英语文献",
+        "word、ppt、pdf等办公软件使用"
+      ],
+      "posted_at": "2026-12-17T16:00:00",
+      "first_seen_at": "2026-12-18T20:47:17.076323",
+      "last_seen_at": "2026-12-18T20:52:14.331220"
+    },
     {
       "id": 1214839,
       "title": "160403-智慧家庭项目部-品牌经理（实习生）-南京",
@@ -50,7 +596,7 @@
       "skills": [],
       "posted_at": "2026-12-17T05:07:04",
       "first_seen_at": "2026-12-17T21:17:41.268211",
-      "last_seen_at": "2026-12-17T21:20:03.445229"
+      "last_seen_at": "2026-12-18T21:23:21.502611"
     },
     {
       "id": 1213821,
@@ -105,7 +651,7 @@
       ],
       "posted_at": "2026-12-17T01:36:51",
       "first_seen_at": "2026-12-17T19:26:26.430173",
-      "last_seen_at": "2026-12-17T19:27:20.668478"
+      "last_seen_at": "2026-12-18T19:27:08.826629"
     },
     {
       "id": 1214016,
@@ -161,7 +707,7 @@
       ],
       "posted_at": "2026-12-16T19:51:29",
       "first_seen_at": "2026-12-17T19:41:14.230131",
-      "last_seen_at": "2026-12-17T19:42:17.753571"
+      "last_seen_at": "2026-12-18T21:02:23.998008"
     },
     {
       "id": 1213604,
@@ -219,7 +765,7 @@
       ],
       "posted_at": "2026-12-16T18:08:40.943000",
       "first_seen_at": "2026-12-17T19:20:21.832734",
-      "last_seen_at": "2026-12-17T20:14:18.427212"
+      "last_seen_at": "2026-12-18T19:23:03.754539"
     },
     {
       "id": 1214697,
@@ -283,7 +829,7 @@
       ],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T20:55:06.774437",
-      "last_seen_at": "2026-12-17T20:56:30.501142"
+      "last_seen_at": "2026-12-18T20:45:14.474968"
     },
     {
       "id": 1213487,
@@ -335,7 +881,7 @@
       "skills": [],
       "posted_at": "2026-12-16T16:00:00",
       "first_seen_at": "2026-12-17T19:16:43.701836",
-      "last_seen_at": "2026-12-17T19:18:02.029074"
+      "last_seen_at": "2026-12-18T19:35:38.126169"
     },
     {
       "id": 1211606,
@@ -393,60 +939,7 @@
       ],
       "posted_at": "2026-12-16T03:58:22",
       "first_seen_at": "2026-12-16T19:35:15.046577",
-      "last_seen_at": "2026-12-17T19:36:21.263993"
-    },
-    {
-      "id": 1212660,
-      "title": "店态营销实习生",
-      "company": "源氏木语",
-      "brand": "源氏木语",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/8xyS6xJnYd2UgPN517AOdW.png",
-      "company_tags": [],
-      "url": "https://app.mokahr.com/social-recruitment/yeswood/142520#/job/6e58d0ac-aa18-46c0-ba5b-6e79e0017226",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "市场营销策划",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Excel办公软件",
-        "VLOOKUP等函数",
-        "基础文案能力",
-        "信息整理",
-        "挖掘产品亮点"
-      ],
-      "posted_at": "2026-12-16T02:59:07",
-      "first_seen_at": "2026-12-16T21:01:03.400559",
-      "last_seen_at": "2026-12-17T20:56:58.873702"
+      "last_seen_at": "2026-12-18T20:28:45.790455"
     },
     {
       "id": 1212416,
@@ -501,7 +994,7 @@
       ],
       "posted_at": "2026-12-16T02:56:21",
       "first_seen_at": "2026-12-16T20:49:30.006798",
-      "last_seen_at": "2026-12-17T20:45:22.291291"
+      "last_seen_at": "2026-12-18T20:45:52.918052"
     },
     {
       "id": 1212154,
@@ -553,7 +1046,7 @@
       ],
       "posted_at": "2026-12-16T02:56:17",
       "first_seen_at": "2026-12-16T20:32:47.768417",
-      "last_seen_at": "2026-12-17T20:54:55.940247"
+      "last_seen_at": "2026-12-18T20:36:41.930903"
     },
     {
       "id": 1212000,
@@ -605,7 +1098,7 @@
       ],
       "posted_at": "2026-12-16T02:56:17",
       "first_seen_at": "2026-12-16T20:16:33.859769",
-      "last_seen_at": "2026-12-17T20:08:44.649202"
+      "last_seen_at": "2026-12-18T20:12:43.892740"
     },
     {
       "id": 1212455,
@@ -670,7 +1163,7 @@
       ],
       "posted_at": "2026-12-16T00:11:27",
       "first_seen_at": "2026-12-16T20:53:15.235281",
-      "last_seen_at": "2026-12-17T19:41:14.230131"
+      "last_seen_at": "2026-12-18T21:02:23.998008"
     },
     {
       "id": 1212487,
@@ -734,7 +1227,7 @@
       ],
       "posted_at": "2026-12-15T20:09:41",
       "first_seen_at": "2026-12-16T20:54:20.694102",
-      "last_seen_at": "2026-12-17T20:50:45.757233"
+      "last_seen_at": "2026-12-18T20:56:23.898974"
     },
     {
       "id": 1212466,
@@ -798,7 +1291,7 @@
       ],
       "posted_at": "2026-12-15T20:09:41",
       "first_seen_at": "2026-12-16T20:53:15.235281",
-      "last_seen_at": "2026-12-17T20:50:26.173915"
+      "last_seen_at": "2026-12-18T21:02:23.998008"
     },
     {
       "id": 1211288,
@@ -853,7 +1346,7 @@
       ],
       "posted_at": "2026-12-15T19:24:49.851000",
       "first_seen_at": "2026-12-16T19:13:46.237439",
-      "last_seen_at": "2026-12-17T19:11:01.081552"
+      "last_seen_at": "2026-12-18T19:14:44.660808"
     },
     {
       "id": 1208568,
@@ -904,7 +1397,7 @@
       ],
       "posted_at": "2026-12-15T09:56:57",
       "first_seen_at": "2026-12-15T19:04:50.684116",
-      "last_seen_at": "2026-12-17T19:05:38.011156"
+      "last_seen_at": "2026-12-18T19:05:09.939885"
     },
     {
       "id": 1209914,
@@ -960,7 +1453,7 @@
       ],
       "posted_at": "2026-12-15T06:32:57",
       "first_seen_at": "2026-12-15T20:32:24.951135",
-      "last_seen_at": "2026-12-17T20:28:44.185707"
+      "last_seen_at": "2026-12-18T20:32:25.139207"
     },
     {
       "id": 1210291,
@@ -1019,7 +1512,7 @@
       ],
       "posted_at": "2026-12-15T03:43:12",
       "first_seen_at": "2026-12-15T20:56:23.875414",
-      "last_seen_at": "2026-12-17T20:36:50.293166"
+      "last_seen_at": "2026-12-18T20:47:00.075347"
     },
     {
       "id": 1210696,
@@ -1069,7 +1562,7 @@
       "skills": [],
       "posted_at": "2026-12-15T03:06:20",
       "first_seen_at": "2026-12-15T21:18:21.291588",
-      "last_seen_at": "2026-12-17T21:17:41.268211"
+      "last_seen_at": "2026-12-18T21:23:21.502611"
     },
     {
       "id": 1210162,
@@ -1131,7 +1624,7 @@
       ],
       "posted_at": "2026-12-15T02:59:02",
       "first_seen_at": "2026-12-15T20:47:14.366969",
-      "last_seen_at": "2026-12-17T20:56:20.353850"
+      "last_seen_at": "2026-12-18T21:00:45.854684"
     },
     {
       "id": 1210045,
@@ -1193,63 +1686,7 @@
       ],
       "posted_at": "2026-12-15T01:33:15",
       "first_seen_at": "2026-12-15T20:42:38.311951",
-      "last_seen_at": "2026-12-17T19:41:14.230131"
-    },
-    {
-      "id": 1210047,
-      "title": "市场品牌实习生",
-      "company": "网易",
-      "brand": "网易",
-      "company_logo_url": null,
-      "company_tags": [
-        "internet",
-        "listed"
-      ],
-      "url": "https://hr.163.com/job-detail.html?id=80526",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "市场营销策划",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "unlimited",
-      "experience_requirement": "不限",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "事件营销",
-        "热点策划",
-        "抖音、小红书、微博、微信公众号、视频号等社交平台的内容调性与传播逻辑",
-        "数据分析",
-        "逻辑梳理能力"
-      ],
-      "posted_at": "2026-12-15T01:17:03",
-      "first_seen_at": "2026-12-15T20:42:38.311951",
-      "last_seen_at": "2026-12-17T19:41:14.230131"
+      "last_seen_at": "2026-12-18T21:02:23.998008"
     },
     {
       "id": 1208818,
@@ -1304,7 +1741,7 @@
       ],
       "posted_at": "2026-12-14T22:55:08.579000",
       "first_seen_at": "2026-12-15T19:12:29.820189",
-      "last_seen_at": "2026-12-17T19:11:01.081552"
+      "last_seen_at": "2026-12-18T19:14:44.660808"
     },
     {
       "id": 1208234,
@@ -1363,7 +1800,7 @@
       ],
       "posted_at": "2026-12-14T11:30:41",
       "first_seen_at": "2026-12-14T21:36:48.567997",
-      "last_seen_at": "2026-12-17T21:26:47.214173"
+      "last_seen_at": "2026-12-18T21:37:39.756978"
     },
     {
       "id": 1208023,
@@ -1419,7 +1856,7 @@
       ],
       "posted_at": "2026-12-14T09:20:02",
       "first_seen_at": "2026-12-14T21:19:23.312463",
-      "last_seen_at": "2026-12-17T21:14:54.108332"
+      "last_seen_at": "2026-12-18T21:21:50.063401"
     },
     {
       "id": 1208035,
@@ -1480,7 +1917,7 @@
       ],
       "posted_at": "2026-12-14T06:21:23",
       "first_seen_at": "2026-12-14T21:19:32.754689",
-      "last_seen_at": "2026-12-17T21:14:34.044430"
+      "last_seen_at": "2026-12-18T21:24:36.911704"
     },
     {
       "id": 1207309,
@@ -1534,7 +1971,7 @@
       ],
       "posted_at": "2026-12-14T05:48:01",
       "first_seen_at": "2026-12-14T20:13:20.520158",
-      "last_seen_at": "2026-12-17T20:11:11.759375"
+      "last_seen_at": "2026-12-18T20:19:27.651986"
     },
     {
       "id": 1206975,
@@ -1588,7 +2025,7 @@
       ],
       "posted_at": "2026-12-14T03:48:16",
       "first_seen_at": "2026-12-14T19:34:57.416833",
-      "last_seen_at": "2026-12-17T19:36:21.263993"
+      "last_seen_at": "2026-12-18T20:28:45.790455"
     },
     {
       "id": 1207961,
@@ -1648,7 +2085,7 @@
       ],
       "posted_at": "2026-12-14T02:37:28",
       "first_seen_at": "2026-12-14T21:18:35.712687",
-      "last_seen_at": "2026-12-17T21:12:49.141917"
+      "last_seen_at": "2026-12-18T21:23:23.177892"
     },
     {
       "id": 1207767,
@@ -1700,7 +2137,7 @@
       ],
       "posted_at": "2026-12-13T19:32:59",
       "first_seen_at": "2026-12-14T21:07:12.043518",
-      "last_seen_at": "2026-12-17T20:50:40.551032"
+      "last_seen_at": "2026-12-18T21:12:24.568084"
     },
     {
       "id": 1208254,
@@ -1745,7 +2182,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:12:47.612667",
-      "last_seen_at": "2026-12-17T21:03:06.252424"
+      "last_seen_at": "2026-12-18T20:53:15.443866"
     },
     {
       "id": 1207753,
@@ -1802,7 +2239,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T21:04:59.917358",
-      "last_seen_at": "2026-12-17T20:55:06.774437"
+      "last_seen_at": "2026-12-18T20:45:14.474968"
     },
     {
       "id": 1207342,
@@ -1857,7 +2294,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T20:20:54.954964",
-      "last_seen_at": "2026-12-17T19:30:21.998850"
+      "last_seen_at": "2026-12-18T20:22:50.517719"
     },
     {
       "id": 1207150,
@@ -1911,7 +2348,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T19:56:51.674477",
-      "last_seen_at": "2026-12-17T19:37:55.414706"
+      "last_seen_at": "2026-12-18T20:00:55.912710"
     },
     {
       "id": 1206076,
@@ -1969,7 +2406,7 @@
       ],
       "posted_at": "2026-12-12T06:42:59",
       "first_seen_at": "2026-12-12T21:50:21.273029",
-      "last_seen_at": "2026-12-17T21:42:21.291694"
+      "last_seen_at": "2026-12-18T21:52:33.361256"
     },
     {
       "id": 1206077,
@@ -2028,7 +2465,7 @@
       ],
       "posted_at": "2026-12-12T06:42:28",
       "first_seen_at": "2026-12-12T21:50:21.273029",
-      "last_seen_at": "2026-12-17T21:42:21.291694"
+      "last_seen_at": "2026-12-18T21:52:33.361256"
     },
     {
       "id": 1205013,
@@ -2085,7 +2522,7 @@
       ],
       "posted_at": "2026-12-11T10:55:11",
       "first_seen_at": "2026-12-11T20:46:16.717455",
-      "last_seen_at": "2026-12-17T19:33:15.384698"
+      "last_seen_at": "2026-12-18T20:42:23.450034"
     },
     {
       "id": 1205566,
@@ -2140,7 +2577,7 @@
       ],
       "posted_at": "2026-12-11T08:55:36",
       "first_seen_at": "2026-12-11T21:54:57.209657",
-      "last_seen_at": "2026-12-17T20:54:21.921653"
+      "last_seen_at": "2026-12-18T20:54:23.047318"
     },
     {
       "id": 1203510,
@@ -2199,7 +2636,7 @@
       ],
       "posted_at": "2026-12-11T07:36:06",
       "first_seen_at": "2026-12-11T10:04:04.215487",
-      "last_seen_at": "2026-12-17T22:26:22.693854"
+      "last_seen_at": "2026-12-18T22:36:45.839164"
     },
     {
       "id": 1204939,
@@ -2248,7 +2685,7 @@
       "skills": [],
       "posted_at": "2026-12-11T06:12:05",
       "first_seen_at": "2026-12-11T20:36:12.183537",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1205027,
@@ -2312,7 +2749,7 @@
       ],
       "posted_at": "2026-12-11T04:10:34",
       "first_seen_at": "2026-12-11T20:46:16.717455",
-      "last_seen_at": "2026-12-17T19:33:15.384698"
+      "last_seen_at": "2026-12-18T20:42:23.450034"
     },
     {
       "id": 1204553,
@@ -2366,7 +2803,7 @@
       ],
       "posted_at": "2026-12-10T22:46:36",
       "first_seen_at": "2026-12-11T19:52:52.162600",
-      "last_seen_at": "2026-12-17T20:38:53.078563"
+      "last_seen_at": "2026-12-18T19:37:17.061136"
     },
     {
       "id": 1213920,
@@ -2416,69 +2853,7 @@
       "skills": [],
       "posted_at": "2026-12-10T22:14:17.042000",
       "first_seen_at": "2026-12-17T19:33:00.413956",
-      "last_seen_at": "2026-12-17T19:33:58.717052"
-    },
-    {
-      "id": 1203978,
-      "title": "达人投放实习生 - 抖音电商",
-      "company": "字节跳动",
-      "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
-      "company_tags": [
-        "internet",
-        "unicorn"
-      ],
-      "url": "https://jobs.bytedance.com/campus/position/7717876676160473397/detail",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "推广/投放",
-      "category_l3": "媒介投放",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "经济学",
-        "市场营销"
-      ],
-      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n1、本科及以上学历在读，经济学、市场营销等相关专业优先；",
-      "major_requirement": "本科及以上学历在读，经济学、市场营销等相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Excel",
-        "PPT",
-        "数据统计与分析",
-        "SQL取数与处理",
-        "数据清洗",
-        "指标定义",
-        "看板搭建",
-        "链接创建测试与点位排期"
-      ],
-      "posted_at": "2026-12-10T19:11:56.295000",
-      "first_seen_at": "2026-12-11T19:04:10.688174",
-      "last_seen_at": "2026-12-17T19:11:01.081552"
+      "last_seen_at": "2026-12-18T19:35:51.360647"
     },
     {
       "id": 1205092,
@@ -2522,7 +2897,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:52:13.989904",
-      "last_seen_at": "2026-12-17T20:33:00.989286"
+      "last_seen_at": "2026-12-18T20:57:07.235661"
     },
     {
       "id": 1202365,
@@ -2568,7 +2943,7 @@
       ],
       "posted_at": "2026-12-10T10:13:09",
       "first_seen_at": "2026-12-10T20:28:03.810483",
-      "last_seen_at": "2026-12-17T19:52:25.537411"
+      "last_seen_at": "2026-12-18T19:55:02.440815"
     },
     {
       "id": 1203165,
@@ -2632,7 +3007,7 @@
       ],
       "posted_at": "2026-12-10T09:26:43",
       "first_seen_at": "2026-12-11T05:12:16.208728",
-      "last_seen_at": "2026-12-17T20:53:04.613732"
+      "last_seen_at": "2026-12-18T20:57:02.244715"
     },
     {
       "id": 1203629,
@@ -2687,7 +3062,7 @@
       ],
       "posted_at": "2026-12-10T05:15:10",
       "first_seen_at": "2026-12-11T14:09:58.047531",
-      "last_seen_at": "2026-12-17T19:59:10.847843"
+      "last_seen_at": "2026-12-18T20:07:13.981325"
     },
     {
       "id": 1203275,
@@ -2741,7 +3116,7 @@
       ],
       "posted_at": "2026-12-10T03:02:19",
       "first_seen_at": "2026-12-11T05:31:57.947959",
-      "last_seen_at": "2026-12-17T21:04:22.372939"
+      "last_seen_at": "2026-12-18T21:09:15.378075"
     },
     {
       "id": 1203513,
@@ -2797,66 +3172,7 @@
       ],
       "posted_at": "2026-12-10T02:25:32",
       "first_seen_at": "2026-12-11T10:04:04.215487",
-      "last_seen_at": "2026-12-17T22:26:22.693854"
-    },
-    {
-      "id": 1201626,
-      "title": "产品内容营销实习生 - 火山引擎",
-      "company": "字节跳动",
-      "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
-      "company_tags": [
-        "internet",
-        "unicorn"
-      ],
-      "url": "https://jobs.bytedance.com/campus/position/7717512125030009093/detail",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "市场营销策划",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "广告学",
-        "设计学类"
-      ],
-      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n本科及以上学历在读，广告、设计、市场相关专业优先；",
-      "major_requirement": "本科及以上学历在读，广告、设计、市场相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "设计能力",
-        "PowerPoint和Keynote",
-        "设计软件使用能力",
-        "视频剪辑能力",
-        "市面上的主流AI产品"
-      ],
-      "posted_at": "2026-12-09T19:30:32.842000",
-      "first_seen_at": "2026-12-10T19:04:28.563397",
-      "last_seen_at": "2026-12-17T19:11:01.081552"
+      "last_seen_at": "2026-12-18T22:36:45.839164"
     },
     {
       "id": 1203064,
@@ -2913,7 +3229,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:30:57.927676",
-      "last_seen_at": "2026-12-17T20:55:06.774437"
+      "last_seen_at": "2026-12-18T20:45:14.474968"
     },
     {
       "id": 1202560,
@@ -2977,7 +3293,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T20:42:58.137010",
-      "last_seen_at": "2026-12-17T20:04:22.050536"
+      "last_seen_at": "2026-12-18T20:40:22.667565"
     },
     {
       "id": 1199232,
@@ -3024,7 +3340,7 @@
       "skills": [],
       "posted_at": "2026-12-09T07:57:59",
       "first_seen_at": "2026-12-09T19:27:22.950929",
-      "last_seen_at": "2026-12-17T19:22:17.915618"
+      "last_seen_at": "2026-12-18T19:24:55.084226"
     },
     {
       "id": 1198742,
@@ -3081,7 +3397,7 @@
       ],
       "posted_at": "2026-12-08T18:30:54",
       "first_seen_at": "2026-12-09T19:00:58.615128",
-      "last_seen_at": "2026-12-17T19:01:01.902393"
+      "last_seen_at": "2026-12-18T19:01:02.769523"
     },
     {
       "id": 1201023,
@@ -3137,7 +3453,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T21:16:46.840735",
-      "last_seen_at": "2026-12-17T20:55:06.774437"
+      "last_seen_at": "2026-12-18T20:45:14.474968"
     },
     {
       "id": 1201012,
@@ -3192,7 +3508,7 @@
       ],
       "posted_at": "2026-12-08T16:00:00",
       "first_seen_at": "2026-12-09T21:16:46.840735",
-      "last_seen_at": "2026-12-17T20:55:06.774437"
+      "last_seen_at": "2026-12-18T20:45:14.474968"
     },
     {
       "id": 1198172,
@@ -3256,7 +3572,7 @@
       ],
       "posted_at": "2026-12-08T07:20:43",
       "first_seen_at": "2026-12-08T20:34:44.663867",
-      "last_seen_at": "2026-12-17T20:53:04.613732"
+      "last_seen_at": "2026-12-18T20:57:02.244715"
     },
     {
       "id": 1199890,
@@ -3320,7 +3636,7 @@
       ],
       "posted_at": "2026-12-08T03:21:48",
       "first_seen_at": "2026-12-09T19:59:47.024395",
-      "last_seen_at": "2026-12-17T22:26:46.462089"
+      "last_seen_at": "2026-12-18T22:38:44.461529"
     },
     {
       "id": 1199891,
@@ -3381,7 +3697,7 @@
       ],
       "posted_at": "2026-12-08T03:20:35",
       "first_seen_at": "2026-12-09T19:59:47.024395",
-      "last_seen_at": "2026-12-17T22:26:46.462089"
+      "last_seen_at": "2026-12-18T22:38:44.461529"
     },
     {
       "id": 1197777,
@@ -3440,7 +3756,7 @@
       ],
       "posted_at": "2026-12-07T21:52:57",
       "first_seen_at": "2026-12-08T20:19:32.420785",
-      "last_seen_at": "2026-12-17T20:38:53.078563"
+      "last_seen_at": "2026-12-18T19:37:17.061136"
     },
     {
       "id": 1197245,
@@ -3496,7 +3812,7 @@
       ],
       "posted_at": "2026-12-07T16:00:00",
       "first_seen_at": "2026-12-08T19:38:07.671971",
-      "last_seen_at": "2026-12-17T19:40:33.865039"
+      "last_seen_at": "2026-12-18T19:21:35.150709"
     },
     {
       "id": 1195652,
@@ -3559,7 +3875,7 @@
       ],
       "posted_at": "2026-12-07T10:09:30",
       "first_seen_at": "2026-12-07T20:43:51.541776",
-      "last_seen_at": "2026-12-17T19:33:15.384698"
+      "last_seen_at": "2026-12-18T20:42:23.450034"
     },
     {
       "id": 1196734,
@@ -3613,7 +3929,7 @@
       ],
       "posted_at": "2026-12-07T09:36:11",
       "first_seen_at": "2026-12-08T19:17:10.050044",
-      "last_seen_at": "2026-12-17T20:01:00.385987"
+      "last_seen_at": "2026-12-18T20:05:03.440288"
     },
     {
       "id": 1194324,
@@ -3677,7 +3993,7 @@
       ],
       "posted_at": "2026-12-07T07:12:05",
       "first_seen_at": "2026-12-07T19:07:36.326559",
-      "last_seen_at": "2026-12-17T19:08:58.857366"
+      "last_seen_at": "2026-12-18T19:09:36.741033"
     },
     {
       "id": 1196638,
@@ -3736,7 +4052,7 @@
       ],
       "posted_at": "2026-12-07T04:05:06",
       "first_seen_at": "2026-12-08T19:15:17.830665",
-      "last_seen_at": "2026-12-17T20:40:58.266390"
+      "last_seen_at": "2026-12-18T20:51:10.400545"
     },
     {
       "id": 1194555,
@@ -3793,7 +4109,7 @@
       ],
       "posted_at": "2026-12-07T02:10:00.893000",
       "first_seen_at": "2026-12-07T19:18:57.694565",
-      "last_seen_at": "2026-12-17T19:11:01.081552"
+      "last_seen_at": "2026-12-18T19:14:44.660808"
     },
     {
       "id": 1195661,
@@ -3851,7 +4167,7 @@
       ],
       "posted_at": "2026-12-07T01:39:39",
       "first_seen_at": "2026-12-07T20:46:02.329742",
-      "last_seen_at": "2026-12-17T19:26:26.430173"
+      "last_seen_at": "2026-12-18T19:27:08.826629"
     },
     {
       "id": 1194245,
@@ -3911,7 +4227,7 @@
       ],
       "posted_at": "2026-12-07T01:25:26.383000",
       "first_seen_at": "2026-12-07T19:01:32.448770",
-      "last_seen_at": "2026-12-17T19:01:37.676491"
+      "last_seen_at": "2026-12-18T19:01:46.227936"
     },
     {
       "id": 1197018,
@@ -3965,7 +4281,7 @@
       ],
       "posted_at": "2026-12-06T17:45:33.605000",
       "first_seen_at": "2026-12-08T19:29:26.899077",
-      "last_seen_at": "2026-12-17T19:18:58.724229"
+      "last_seen_at": "2026-12-18T19:21:04.443503"
     },
     {
       "id": 1195440,
@@ -4021,7 +4337,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T20:21:58.096502",
-      "last_seen_at": "2026-12-17T19:32:20.928280"
+      "last_seen_at": "2026-12-18T20:26:35.755973"
     },
     {
       "id": 1192635,
@@ -4078,7 +4394,7 @@
       ],
       "posted_at": "2026-12-04T08:13:50",
       "first_seen_at": "2026-12-04T20:21:56.368967",
-      "last_seen_at": "2026-12-17T19:36:21.263993"
+      "last_seen_at": "2026-12-18T20:28:45.790455"
     },
     {
       "id": 1193045,
@@ -4131,7 +4447,7 @@
       ],
       "posted_at": "2026-12-04T06:44:53",
       "first_seen_at": "2026-12-04T20:45:58.042711",
-      "last_seen_at": "2026-12-17T19:33:15.384698"
+      "last_seen_at": "2026-12-18T20:42:23.450034"
     },
     {
       "id": 1192101,
@@ -4188,7 +4504,7 @@
       "skills": [],
       "posted_at": "2026-12-04T06:24:52.730000",
       "first_seen_at": "2026-12-04T19:29:21.535885",
-      "last_seen_at": "2026-12-17T19:18:58.724229"
+      "last_seen_at": "2026-12-18T19:21:04.443503"
     },
     {
       "id": 1192000,
@@ -4246,7 +4562,64 @@
       ],
       "posted_at": "2026-12-04T03:15:25",
       "first_seen_at": "2026-12-04T19:20:14.777029",
-      "last_seen_at": "2026-12-17T21:04:22.372939"
+      "last_seen_at": "2026-12-18T21:09:15.378075"
+    },
+    {
+      "id": 1191829,
+      "title": "媒介增长营销实习生 - TikTok直播",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7715355369381513477/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "推广/投放",
+      "category_l3": "SEO",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "基础内容运营流程",
+        "基础审美",
+        "简单的设计能力",
+        "Canva",
+        "PS",
+        "Figma"
+      ],
+      "posted_at": "2026-12-04T00:02:44.086000",
+      "first_seen_at": "2026-12-04T19:07:13.533825",
+      "last_seen_at": "2026-12-18T19:14:44.660808"
     },
     {
       "id": 1192085,
@@ -4303,7 +4676,7 @@
       ],
       "posted_at": "2026-12-03T23:18:33.640000",
       "first_seen_at": "2026-12-04T19:27:02.881796",
-      "last_seen_at": "2026-12-17T19:18:11.309270"
+      "last_seen_at": "2026-12-18T19:21:23.228451"
     },
     {
       "id": 1192104,
@@ -4360,7 +4733,7 @@
       ],
       "posted_at": "2026-12-03T18:52:09.196000",
       "first_seen_at": "2026-12-04T19:29:21.535885",
-      "last_seen_at": "2026-12-17T19:18:58.724229"
+      "last_seen_at": "2026-12-18T19:21:04.443503"
     },
     {
       "id": 1192630,
@@ -4420,7 +4793,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:18:58.534803",
-      "last_seen_at": "2026-12-17T19:32:20.928280"
+      "last_seen_at": "2026-12-18T20:26:35.755973"
     },
     {
       "id": 1192442,
@@ -4472,7 +4845,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:58:50.730534",
-      "last_seen_at": "2026-12-17T20:18:41.454313"
+      "last_seen_at": "2026-12-18T19:52:56.852045"
     },
     {
       "id": 1192157,
@@ -4524,7 +4897,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T19:32:04.901951",
-      "last_seen_at": "2026-12-17T20:02:44.885922"
+      "last_seen_at": "2026-12-18T19:36:48.019321"
     },
     {
       "id": 1189936,
@@ -4587,7 +4960,7 @@
       ],
       "posted_at": "2026-12-03T10:21:33",
       "first_seen_at": "2026-12-03T18:30:57.133160",
-      "last_seen_at": "2026-12-17T21:16:19.168355"
+      "last_seen_at": "2026-12-18T21:24:20.102011"
     },
     {
       "id": 1184099,
@@ -4645,7 +5018,70 @@
       ],
       "posted_at": "2026-12-03T03:28:05.855000",
       "first_seen_at": "2026-12-03T16:05:18.642981",
-      "last_seen_at": "2026-12-17T19:03:32.754158"
+      "last_seen_at": "2026-12-18T19:05:21.344671"
+    },
+    {
+      "id": 1184791,
+      "title": "市场策略运营实习生 - TikTok Shop",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4DiWEy4C2xx52vsNXM2llCPW.ico",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7715017207504554245/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "市场/公关/广告",
+      "subcategory": "市场营销",
+      "category_l3": "市场营销策划",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学",
+        "英语",
+        "新闻传播学类",
+        "计算机科学与技术",
+        "市场营销"
+      ],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n本科及以上学历在读，专业为市场营销、新闻传播、英语、经济学及计算机科学等相关专业；",
+      "major_requirement": "专业为市场营销、新闻传播、英语、经济学及计算机科学等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "数据分析整理能力",
+        "Excel",
+        "PPT",
+        "PS",
+        "视频剪辑类软件",
+        "口语、阅读、写作能力达大学英语六级水平"
+      ],
+      "posted_at": "2026-12-03T02:16:23.463000",
+      "first_seen_at": "2026-12-03T16:11:38.968709",
+      "last_seen_at": "2026-12-18T19:14:44.660808"
     },
     {
       "id": 1187421,
@@ -4701,7 +5137,7 @@
       ],
       "posted_at": "2026-12-03T01:10:54",
       "first_seen_at": "2026-12-03T17:34:51.271697",
-      "last_seen_at": "2026-12-17T20:49:14.864790"
+      "last_seen_at": "2026-12-18T20:56:23.898974"
     },
     {
       "id": 1190996,
@@ -4754,7 +5190,7 @@
       ],
       "posted_at": "2026-12-02T08:56:59",
       "first_seen_at": "2026-12-03T19:09:58.177071",
-      "last_seen_at": "2026-12-17T20:28:44.185707"
+      "last_seen_at": "2026-12-18T20:32:25.139207"
     },
     {
       "id": 1189501,
@@ -4817,63 +5253,7 @@
       ],
       "posted_at": "2026-12-02T06:33:44",
       "first_seen_at": "2026-12-03T18:15:58.232978",
-      "last_seen_at": "2026-12-17T20:13:28.347006"
-    },
-    {
-      "id": 1189566,
-      "title": "日常实习-市场营销实习生-网约车平台部【MJ020948】",
-      "company": "滴滴",
-      "brand": "滴滴",
-      "company_logo_url": null,
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/b3194bbe-5415-4ecd-9c00-864ec6c07d0d",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "市场营销策划",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "广告学",
-        "市场营销"
-      ],
-      "graduation_requirement": "本科3年级及以上学历，熟悉互联网广告业务、市场营销或者广告学专业优先；非应届生优先；",
-      "major_requirement": "市场营销或者广告学专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Office、Excel、PPT等办公软件"
-      ],
-      "posted_at": "2026-12-02T02:30:44",
-      "first_seen_at": "2026-12-03T18:15:58.957010",
-      "last_seen_at": "2026-12-17T19:33:15.384698"
+      "last_seen_at": "2026-12-18T20:19:07.203921"
     },
     {
       "id": 1183908,
@@ -4923,7 +5303,7 @@
       "skills": [],
       "posted_at": "2026-12-02T01:47:09",
       "first_seen_at": "2026-12-03T16:02:21.485276",
-      "last_seen_at": "2026-12-17T19:05:38.011156"
+      "last_seen_at": "2026-12-18T19:05:09.939885"
     },
     {
       "id": 1185673,
@@ -4983,7 +5363,7 @@
       ],
       "posted_at": "2026-12-01T18:41:29.416000",
       "first_seen_at": "2026-12-03T16:29:29.959309",
-      "last_seen_at": "2026-12-17T19:18:58.724229"
+      "last_seen_at": "2026-12-18T19:21:04.443503"
     },
     {
       "id": 1186876,
@@ -5038,7 +5418,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T17:10:51.660865",
-      "last_seen_at": "2026-12-17T20:06:19.741910"
+      "last_seen_at": "2026-12-18T20:40:24.711620"
     },
     {
       "id": 1186603,
@@ -5096,7 +5476,7 @@
       ],
       "posted_at": "2026-12-01T08:00:00",
       "first_seen_at": "2026-12-03T16:52:52.353478",
-      "last_seen_at": "2026-12-17T20:40:18.843150"
+      "last_seen_at": "2026-12-18T20:48:22.654215"
     },
     {
       "id": 1183949,
@@ -5151,7 +5531,7 @@
       ],
       "posted_at": "2026-12-01T06:10:16",
       "first_seen_at": "2026-12-03T16:03:26.142931",
-      "last_seen_at": "2026-12-17T19:01:24.784181"
+      "last_seen_at": "2026-12-18T19:01:27.770012"
     },
     {
       "id": 1190499,
@@ -5210,7 +5590,7 @@
       ],
       "posted_at": "2026-12-01T02:53:15",
       "first_seen_at": "2026-12-03T18:47:01.815916",
-      "last_seen_at": "2026-12-17T20:56:20.353850"
+      "last_seen_at": "2026-12-18T21:00:45.854684"
     },
     {
       "id": 1181491,
@@ -5264,7 +5644,7 @@
       ],
       "posted_at": "2026-11-30T18:01:53",
       "first_seen_at": "2026-11-30T19:28:59.149768",
-      "last_seen_at": "2026-12-17T19:36:21.263993"
+      "last_seen_at": "2026-12-18T20:28:45.790455"
     },
     {
       "id": 1183110,
@@ -5324,7 +5704,7 @@
       ],
       "posted_at": "2026-11-30T15:03:38",
       "first_seen_at": "2026-11-30T21:33:18.974697",
-      "last_seen_at": "2026-12-17T20:49:32.804549"
+      "last_seen_at": "2026-12-18T20:51:40.471546"
     },
     {
       "id": 1181660,
@@ -5376,7 +5756,7 @@
       ],
       "posted_at": "2026-11-30T14:43:25",
       "first_seen_at": "2026-11-30T19:42:44.352352",
-      "last_seen_at": "2026-12-17T20:46:58.390161"
+      "last_seen_at": "2026-12-18T20:43:15.107735"
     },
     {
       "id": 1181615,
@@ -5431,7 +5811,7 @@
       ],
       "posted_at": "2026-11-30T14:37:00",
       "first_seen_at": "2026-11-30T19:32:55.426251",
-      "last_seen_at": "2026-12-17T19:33:15.183260"
+      "last_seen_at": "2026-12-18T20:36:23.918211"
     },
     {
       "id": 1182683,
@@ -5487,7 +5867,7 @@
       ],
       "posted_at": "2026-11-30T11:44:13.843000",
       "first_seen_at": "2026-11-30T21:09:04.464784",
-      "last_seen_at": "2026-12-17T19:01:33.078354"
+      "last_seen_at": "2026-12-18T19:01:39.314601"
     },
     {
       "id": 1182234,
@@ -5539,7 +5919,7 @@
       ],
       "posted_at": "2026-11-30T10:56:58",
       "first_seen_at": "2026-11-30T20:31:18.984772",
-      "last_seen_at": "2026-12-17T19:04:51.893148"
+      "last_seen_at": "2026-12-18T19:05:12.212532"
     },
     {
       "id": 1180787,
@@ -5653,7 +6033,7 @@
       ],
       "posted_at": "2026-11-30T09:49:17.730000",
       "first_seen_at": "2026-11-30T21:19:27.259911",
-      "last_seen_at": "2026-12-17T19:26:38.535073"
+      "last_seen_at": "2026-12-18T19:29:22.141033"
     },
     {
       "id": 1181254,
@@ -5714,7 +6094,7 @@
       ],
       "posted_at": "2026-11-30T08:21:18",
       "first_seen_at": "2026-11-30T19:14:30.178241",
-      "last_seen_at": "2026-12-17T19:24:21.031449"
+      "last_seen_at": "2026-12-18T19:46:57.831453"
     },
     {
       "id": 1178926,
@@ -5770,7 +6150,7 @@
       ],
       "posted_at": "2026-11-27T16:55:08",
       "first_seen_at": "2026-11-27T22:01:03.688169",
-      "last_seen_at": "2026-12-17T20:08:44.700819"
+      "last_seen_at": "2026-12-18T20:16:59.478226"
     },
     {
       "id": 1178857,
@@ -5826,7 +6206,7 @@
       ],
       "posted_at": "2026-11-27T16:20:54",
       "first_seen_at": "2026-11-27T21:40:32.627478",
-      "last_seen_at": "2026-12-17T21:04:22.372939"
+      "last_seen_at": "2026-12-18T21:09:15.378075"
     },
     {
       "id": 1183195,
@@ -5887,7 +6267,7 @@
       ],
       "posted_at": "2026-11-27T15:16:41",
       "first_seen_at": "2026-11-30T21:39:02.817036",
-      "last_seen_at": "2026-12-17T19:19:20.769081"
+      "last_seen_at": "2026-12-18T19:19:30.849093"
     },
     {
       "id": 1178854,
@@ -5939,7 +6319,7 @@
       ],
       "posted_at": "2026-11-27T11:52:08",
       "first_seen_at": "2026-11-27T21:39:51.657801",
-      "last_seen_at": "2026-12-17T20:58:43.422480"
+      "last_seen_at": "2026-12-18T21:03:27.601437"
     },
     {
       "id": 1178852,
@@ -5991,7 +6371,7 @@
       ],
       "posted_at": "2026-11-27T11:52:08",
       "first_seen_at": "2026-11-27T21:39:50.664261",
-      "last_seen_at": "2026-12-17T20:58:36.501382"
+      "last_seen_at": "2026-12-18T21:03:21.408348"
     },
     {
       "id": 1178850,
@@ -6043,7 +6423,7 @@
       ],
       "posted_at": "2026-11-27T11:52:08",
       "first_seen_at": "2026-11-27T21:39:47.733195",
-      "last_seen_at": "2026-12-17T21:06:26.582534"
+      "last_seen_at": "2026-12-18T21:10:29.440963"
     },
     {
       "id": 1178848,
@@ -6095,7 +6475,7 @@
       ],
       "posted_at": "2026-11-27T11:52:08",
       "first_seen_at": "2026-11-27T21:39:47.505454",
-      "last_seen_at": "2026-12-17T20:52:06.657233"
+      "last_seen_at": "2026-12-18T20:55:35.038584"
     },
     {
       "id": 1178846,
@@ -6147,7 +6527,7 @@
       ],
       "posted_at": "2026-11-27T11:52:08",
       "first_seen_at": "2026-11-27T21:39:47.015272",
-      "last_seen_at": "2026-12-17T20:51:59.877192"
+      "last_seen_at": "2026-12-18T20:55:29.304562"
     },
     {
       "id": 1178839,
@@ -6199,7 +6579,7 @@
       ],
       "posted_at": "2026-11-27T11:52:08",
       "first_seen_at": "2026-11-27T21:38:46.772613",
-      "last_seen_at": "2026-12-17T19:15:36.265134"
+      "last_seen_at": "2026-12-18T19:15:51.708466"
     },
     {
       "id": 1176439,
@@ -6265,7 +6645,7 @@
       ],
       "posted_at": "2026-11-27T06:35:36.429000",
       "first_seen_at": "2026-11-27T19:00:20.965831",
-      "last_seen_at": "2026-12-17T19:20:21.832734"
+      "last_seen_at": "2026-12-18T19:23:03.754539"
     },
     {
       "id": 1178963,
@@ -6317,7 +6697,7 @@
       "skills": [],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-27T22:01:43.007249",
-      "last_seen_at": "2026-12-17T19:16:43.701836"
+      "last_seen_at": "2026-12-18T19:35:38.126169"
     },
     {
       "id": 1177041,
@@ -6378,7 +6758,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-27T19:04:03.869680",
-      "last_seen_at": "2026-12-17T19:32:20.928280"
+      "last_seen_at": "2026-12-18T20:26:35.755973"
     },
     {
       "id": 1175967,
@@ -6429,7 +6809,7 @@
       ],
       "posted_at": "2026-11-26T16:23:36",
       "first_seen_at": "2026-11-26T21:48:55.041328",
-      "last_seen_at": "2026-12-17T19:39:02.758068"
+      "last_seen_at": "2026-12-18T19:41:45.813930"
     },
     {
       "id": 1176184,
@@ -6480,7 +6860,7 @@
       ],
       "posted_at": "2026-11-26T16:08:56",
       "first_seen_at": "2026-11-26T22:34:58.408499",
-      "last_seen_at": "2026-12-17T20:11:11.759375"
+      "last_seen_at": "2026-12-18T20:19:27.651986"
     },
     {
       "id": 1173978,
@@ -6590,7 +6970,7 @@
       ],
       "posted_at": "2026-11-26T11:15:26",
       "first_seen_at": "2026-11-26T19:29:48.533476",
-      "last_seen_at": "2026-12-17T19:36:21.263993"
+      "last_seen_at": "2026-12-18T20:28:45.790455"
     },
     {
       "id": 1175864,
@@ -6652,7 +7032,7 @@
       ],
       "posted_at": "2026-11-26T07:01:15.666000",
       "first_seen_at": "2026-11-26T21:38:09.278944",
-      "last_seen_at": "2026-12-17T19:33:17.095507"
+      "last_seen_at": "2026-12-18T19:36:15.636927"
     },
     {
       "id": 1174295,
@@ -6710,7 +7090,7 @@
       ],
       "posted_at": "2026-11-26T05:42:27",
       "first_seen_at": "2026-11-26T19:15:05.639524",
-      "last_seen_at": "2026-12-17T19:24:21.031449"
+      "last_seen_at": "2026-12-18T19:46:57.831453"
     },
     {
       "id": 1175575,
@@ -6767,7 +7147,7 @@
       ],
       "posted_at": "2026-11-26T02:50:22.438000",
       "first_seen_at": "2026-11-26T21:06:14.286911",
-      "last_seen_at": "2026-12-17T19:01:33.078354"
+      "last_seen_at": "2026-12-18T19:01:39.314601"
     },
     {
       "id": 1174666,
@@ -6823,7 +7203,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:39:47.269102",
-      "last_seen_at": "2026-12-17T20:56:20.759714"
+      "last_seen_at": "2026-12-18T20:47:02.985710"
     },
     {
       "id": 1172242,
@@ -6879,7 +7259,7 @@
       ],
       "posted_at": "2026-11-25T15:56:42",
       "first_seen_at": "2026-11-25T20:34:14.215624",
-      "last_seen_at": "2026-12-17T19:18:57.511570"
+      "last_seen_at": "2026-12-18T19:18:59.005851"
     },
     {
       "id": 1173239,
@@ -6928,7 +7308,7 @@
       "skills": [],
       "posted_at": "2026-11-25T13:49:30",
       "first_seen_at": "2026-11-25T22:21:23.710238",
-      "last_seen_at": "2026-12-17T21:52:22.153426"
+      "last_seen_at": "2026-12-18T22:02:43.557092"
     },
     {
       "id": 1172958,
@@ -6987,7 +7367,7 @@
       ],
       "posted_at": "2026-11-25T12:13:46",
       "first_seen_at": "2026-11-25T21:35:44.651554",
-      "last_seen_at": "2026-12-17T20:52:49.349126"
+      "last_seen_at": "2026-12-18T20:53:49.542338"
     },
     {
       "id": 1171395,
@@ -7039,7 +7419,7 @@
       ],
       "posted_at": "2026-11-25T11:59:21",
       "first_seen_at": "2026-11-25T19:41:07.300298",
-      "last_seen_at": "2026-12-17T20:46:58.390161"
+      "last_seen_at": "2026-12-18T20:43:15.107735"
     },
     {
       "id": 1173032,
@@ -7097,7 +7477,7 @@
       ],
       "posted_at": "2026-11-25T10:59:29",
       "first_seen_at": "2026-11-25T21:39:52.428551",
-      "last_seen_at": "2026-12-17T21:06:26.582534"
+      "last_seen_at": "2026-12-18T21:10:29.440963"
     },
     {
       "id": 1173031,
@@ -7155,7 +7535,7 @@
       ],
       "posted_at": "2026-11-25T10:59:29",
       "first_seen_at": "2026-11-25T21:39:52.224965",
-      "last_seen_at": "2026-12-17T20:52:06.657233"
+      "last_seen_at": "2026-12-18T20:55:35.038584"
     },
     {
       "id": 1173023,
@@ -7213,7 +7593,7 @@
       ],
       "posted_at": "2026-11-25T10:59:29",
       "first_seen_at": "2026-11-25T21:38:48.199466",
-      "last_seen_at": "2026-12-17T19:15:36.265134"
+      "last_seen_at": "2026-12-18T19:15:51.708466"
     },
     {
       "id": 1172145,
@@ -7272,7 +7652,7 @@
       ],
       "posted_at": "2026-11-25T00:00:00",
       "first_seen_at": "2026-11-25T20:32:05.724603",
-      "last_seen_at": "2026-12-17T19:19:22.992252"
+      "last_seen_at": "2026-12-18T19:19:33.233823"
     },
     {
       "id": 1169278,
@@ -7317,7 +7697,7 @@
       ],
       "posted_at": "2026-11-24T16:41:10",
       "first_seen_at": "2026-11-24T21:39:40.507492",
-      "last_seen_at": "2026-12-17T20:21:02.158215"
+      "last_seen_at": "2026-12-18T20:24:53.126749"
     },
     {
       "id": 1169209,
@@ -7372,7 +7752,7 @@
       ],
       "posted_at": "2026-11-24T13:11:40.502000",
       "first_seen_at": "2026-11-24T21:36:01.640673",
-      "last_seen_at": "2026-12-17T19:30:45.641872"
+      "last_seen_at": "2026-12-18T19:33:26.803638"
     },
     {
       "id": 1169206,
@@ -7429,7 +7809,7 @@
       ],
       "posted_at": "2026-11-24T13:11:40.502000",
       "first_seen_at": "2026-11-24T21:35:55.749931",
-      "last_seen_at": "2026-12-17T19:30:40.971333"
+      "last_seen_at": "2026-12-18T19:33:21.177010"
     },
     {
       "id": 1190014,
@@ -7484,7 +7864,7 @@
       ],
       "posted_at": "2026-11-24T09:19:32",
       "first_seen_at": "2026-12-03T18:32:46.998313",
-      "last_seen_at": "2026-12-17T20:06:34.838795"
+      "last_seen_at": "2026-12-18T20:10:54.963958"
     },
     {
       "id": 1169250,
@@ -7545,7 +7925,7 @@
       ],
       "posted_at": "2026-11-24T06:14:52.328000",
       "first_seen_at": "2026-11-24T21:38:34.675719",
-      "last_seen_at": "2026-12-17T19:24:21.779820"
+      "last_seen_at": "2026-12-18T19:27:02.846533"
     },
     {
       "id": 1167250,
@@ -7601,7 +7981,7 @@
       ],
       "posted_at": "2026-11-24T03:59:15",
       "first_seen_at": "2026-11-24T19:03:08.755326",
-      "last_seen_at": "2026-12-17T19:35:14.967514"
+      "last_seen_at": "2026-12-18T21:00:23.718690"
     },
     {
       "id": 1210272,
@@ -7716,7 +8096,7 @@
       ],
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-24T19:40:14.721721",
-      "last_seen_at": "2026-12-17T20:18:41.454313"
+      "last_seen_at": "2026-12-18T19:52:56.852045"
     },
     {
       "id": 1167368,
@@ -7783,7 +8163,7 @@
       ],
       "posted_at": "2026-11-24T00:00:00",
       "first_seen_at": "2026-11-24T19:03:28.062974",
-      "last_seen_at": "2026-12-17T19:32:20.928280"
+      "last_seen_at": "2026-12-18T20:26:35.755973"
     },
     {
       "id": 1163632,
@@ -7996,7 +8376,7 @@
       "skills": [],
       "posted_at": "2026-11-23T13:55:56",
       "first_seen_at": "2026-11-23T21:48:58.405697",
-      "last_seen_at": "2026-12-17T20:58:20.532231"
+      "last_seen_at": "2026-12-18T21:00:47.572052"
     },
     {
       "id": 1165839,
@@ -8051,7 +8431,7 @@
       ],
       "posted_at": "2026-11-23T10:43:18",
       "first_seen_at": "2026-11-23T21:50:32.625722",
-      "last_seen_at": "2026-12-17T20:44:40.950367"
+      "last_seen_at": "2026-12-18T20:54:46.633541"
     },
     {
       "id": 1165676,
@@ -8105,7 +8485,7 @@
       ],
       "posted_at": "2026-11-23T10:26:07",
       "first_seen_at": "2026-11-23T21:38:03.494477",
-      "last_seen_at": "2026-12-17T20:32:50.692209"
+      "last_seen_at": "2026-12-18T20:43:23.321663"
     },
     {
       "id": 1165385,
@@ -8155,7 +8535,7 @@
       "skills": [],
       "posted_at": "2026-11-23T09:23:45",
       "first_seen_at": "2026-11-23T21:04:19.698424",
-      "last_seen_at": "2026-12-17T21:17:41.268211"
+      "last_seen_at": "2026-12-18T21:23:21.502611"
     },
     {
       "id": 1165760,
@@ -8217,7 +8597,7 @@
       ],
       "posted_at": "2026-11-23T06:43:53.570000",
       "first_seen_at": "2026-11-23T21:45:44.279855",
-      "last_seen_at": "2026-12-17T19:24:34.583705"
+      "last_seen_at": "2026-12-18T19:27:18.360911"
     },
     {
       "id": 1166411,
@@ -8275,7 +8655,7 @@
       ],
       "posted_at": "2026-11-23T00:00:00",
       "first_seen_at": "2026-11-23T23:13:42.115296",
-      "last_seen_at": "2026-12-17T19:41:56.747763"
+      "last_seen_at": "2026-12-18T19:22:58.535832"
     },
     {
       "id": 1159085,
@@ -8388,7 +8768,7 @@
       ],
       "posted_at": "2026-11-20T09:37:10.992000",
       "first_seen_at": "2026-11-20T21:56:26.328708",
-      "last_seen_at": "2026-12-17T19:05:27.536786"
+      "last_seen_at": "2026-12-18T19:07:00.223153"
     },
     {
       "id": 1159113,
@@ -8449,7 +8829,7 @@
       ],
       "posted_at": "2026-11-20T08:23:31",
       "first_seen_at": "2026-11-20T19:03:27.766580",
-      "last_seen_at": "2026-12-17T19:35:14.967514"
+      "last_seen_at": "2026-12-18T21:00:23.718690"
     },
     {
       "id": 1161040,
@@ -8513,7 +8893,7 @@
       ],
       "posted_at": "2026-11-20T06:42:26.205000",
       "first_seen_at": "2026-11-20T21:52:21.640918",
-      "last_seen_at": "2026-12-17T19:18:11.309270"
+      "last_seen_at": "2026-12-18T19:21:23.228451"
     },
     {
       "id": 1168836,
@@ -8572,7 +8952,7 @@
       ],
       "posted_at": "2026-11-20T06:08:35.765000",
       "first_seen_at": "2026-11-24T20:57:14.018520",
-      "last_seen_at": "2026-12-17T19:18:58.724229"
+      "last_seen_at": "2026-12-18T19:21:04.443503"
     },
     {
       "id": 1161147,
@@ -8627,7 +9007,7 @@
       ],
       "posted_at": "2026-11-20T05:52:47.501000",
       "first_seen_at": "2026-11-20T21:55:30.464701",
-      "last_seen_at": "2026-12-17T19:28:43.472917"
+      "last_seen_at": "2026-12-18T19:31:21.191006"
     },
     {
       "id": 1158818,
@@ -8680,555 +9060,7 @@
       "skills": [],
       "posted_at": "2026-11-20T00:00:00",
       "first_seen_at": "2026-11-20T19:00:19.150705",
-      "last_seen_at": "2026-12-17T19:45:14.262866"
-    },
-    {
-      "id": 1157414,
-      "title": "文案实习生-北京",
-      "company": "特斯拉",
-      "brand": "特斯拉",
-      "company_logo_url": null,
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/tesla/41460#/job/e9731e33-4627-47ce-a868-dcc3c3260ed3",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "广告",
-      "category_l3": "广告文案",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "PS的基础功能"
-      ],
-      "posted_at": "2026-11-19T16:03:20",
-      "first_seen_at": "2026-11-19T21:48:33.621068",
-      "last_seen_at": "2026-12-17T20:32:50.692209"
-    },
-    {
-      "id": 1157699,
-      "title": "实习生",
-      "company": "商米科技",
-      "brand": "商米科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3XnIIH2m0IlP412REFVrBPg.ico",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/sunmi/118589#/job/fe294848-5021-46b1-932f-287217b24b5e",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "市场营销策划",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [
-        "语言学",
-        "新闻学",
-        "市场营销"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "重点院校本科学历，市场营销学、新闻学、语言学相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "PPT、Excel、Word等办公软件",
-        "排版、布局、美化能力",
-        "视频剪辑",
-        "文字输出能力",
-        "阅读英文文献，并输出英文文献"
-      ],
-      "posted_at": "2026-11-19T13:41:06",
-      "first_seen_at": "2026-11-19T22:07:57.352383",
-      "last_seen_at": "2026-12-17T20:40:41.052006"
-    },
-    {
-      "id": 1157853,
-      "title": "烟台中心支公司-实习生岗",
-      "company": "中国太平",
-      "brand": "中国太平",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://cntaiping.zhiye.com/intern/detail?jobAdId=e78c66a7-0e33-4388-843f-8a5eecd8b910",
-      "status": "open",
-      "cities": [
-        "烟台"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": "烟台"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "活动策划执行",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": "学历及专业要求：本科及以上学历，高校在校生，专业不限，金融保险类优先；",
-      "major_requirement": "本科及以上学历，高校在校生，专业不限，金融保险类优先",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在读学生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "各种办公软件"
-      ],
-      "posted_at": "2026-11-19T11:09:51",
-      "first_seen_at": "2026-11-19T22:14:10.194703",
-      "last_seen_at": "2026-12-17T20:08:44.700819"
-    },
-    {
-      "id": 1156984,
-      "title": "130805-运营商解决方案团队-MKT经理-技术（实习生）-深圳",
-      "company": "中兴通讯",
-      "brand": "中兴通讯",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/recommendation-apply/zte/73988#/job/d9881505-189f-4d60-a0b1-1812a3c67a9f",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-19T08:45:14",
-      "first_seen_at": "2026-11-19T21:21:00.839674",
-      "last_seen_at": "2026-12-17T21:17:41.268211"
-    },
-    {
-      "id": 1156914,
-      "title": "市场实习生（北京大区）",
-      "company": "小鹏汽车",
-      "brand": "小鹏汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://xiaopeng.jobs.feishu.cn/campus/position/7709797636492986650/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "活动策划执行",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "驾照",
-        "开车",
-        "日常办公软件(Word/Excel/PPT)"
-      ],
-      "posted_at": "2026-11-19T08:36:23.300000",
-      "first_seen_at": "2026-11-19T21:13:59.048964",
-      "last_seen_at": "2026-12-17T19:33:19.761820"
-    },
-    {
-      "id": 1156896,
-      "title": "市场实习生（北京大区）",
-      "company": "小鹏汽车",
-      "brand": "小鹏汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/42QIkllVal8mgmaC7i3N4.ico",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://xiaopeng.jobs.feishu.cn/campus/position/7709797636492986650/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "活动策划执行",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "驾照",
-        "开车",
-        "日常办公软件(Word/Excel/PPT)"
-      ],
-      "posted_at": "2026-11-19T08:36:23.300000",
-      "first_seen_at": "2026-11-19T21:00:42.529292",
-      "last_seen_at": "2026-12-17T19:33:03.878457"
-    },
-    {
-      "id": 1155294,
-      "title": "B端策略分析实习生（可灵AI）",
-      "company": "快手",
-      "brand": "快手",
-      "company_logo_url": null,
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://zhaopin.kuaishou.cn#/official/trainee/job-info/33452",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "调研分析",
-      "category_l3": "商业数据分析",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "本科及以上学历在读",
-      "major_requirement": "专业不限，理工科优先",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "AI工具（GPT/Claude等）使用经验",
-        "案头研究能力",
-        "行业/竞品分析报告"
-      ],
-      "posted_at": "2026-11-19T04:26:52",
-      "first_seen_at": "2026-11-19T19:03:07.140997",
-      "last_seen_at": "2026-12-17T19:35:14.967514"
-    },
-    {
-      "id": 1157588,
-      "title": "【28届校招储备】海外广告投放实习生",
-      "company": "莉莉丝",
-      "brand": "莉莉丝",
-      "company_logo_url": null,
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://lilithgames.jobs.feishu.cn/intern/position/7709719652877109531/detail",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "推广/投放",
-      "category_l3": "信息流优化师",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "【28届校招储备】海外广告投放实习生\n仅限预计27年11月--28年10月毕业的在校生投递，实习表现优秀者将有机会转正留用。",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027,
-        2028
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "excel",
-        "英语能力"
-      ],
-      "posted_at": "2026-11-19T03:37:05.338000",
-      "first_seen_at": "2026-11-19T22:00:49.495371",
-      "last_seen_at": "2026-12-17T19:18:11.309270"
-    },
-    {
-      "id": 1155945,
-      "title": "音乐人商务实习生（云上工作室）",
-      "company": "网易云音乐",
-      "brand": "网易云音乐",
-      "company_logo_url": null,
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://hr.163.com/job-detail.html?id=80010",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "市场营销策划",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "2027年及之后毕业，专业不限，实习时间保证四个月以上，一周至少到岗四天。",
-      "major_requirement": "专业不限",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "unlimited",
-      "experience_requirement": "不限",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "短视频平台生态及当下流行趋势",
-        "音乐欣赏能力",
-        "文案表达能力",
-        "音乐细分风格",
-        "热歌营销玩法",
-        "垂类达人资源",
-        "音乐制作软件",
-        "AI音乐"
-      ],
-      "posted_at": "2026-11-19T02:02:33",
-      "first_seen_at": "2026-11-19T19:39:55.990726",
-      "last_seen_at": "2026-12-17T20:49:14.864790"
-    },
-    {
-      "id": 1155951,
-      "title": "Internship Consumer Marketing, Shaving category",
-      "company": "Philips",
-      "brand": "Philips",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2NgskhVtlke3DE5nl8QkcD.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://www.careers.philips.com/global/en/job/PHILUS595422ENGLOBAL/Internship-Consumer-Marketing-Shaving-category",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "市场/公关/广告",
-      "subcategory": "市场营销",
-      "category_l3": "市场营销策划",
-      "education_min": null,
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [],
-      "graduation_requirement": "Be registered as a student during the entire internship period.",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "analytical skills",
-        "interpersonal skills",
-        "managing projects",
-        "communication skills in English"
-      ],
-      "posted_at": "2026-11-19T00:00:00",
-      "first_seen_at": "2026-11-19T19:40:04.459574",
-      "last_seen_at": "2026-12-17T20:18:41.454313"
+      "last_seen_at": "2026-12-18T20:56:22.557193"
     }
   ]
 }
